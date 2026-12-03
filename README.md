@@ -4,7 +4,7 @@ Programa en Python que calcula el total de horas semanales de cada recurso de un
 
 > **Curso:** Fundamentos de Programación (213022) · **Fase 5:** Evaluación Final POA
 > **Universidad Nacional Abierta y a Distancia (UNAD)** · Programa de Ingeniería de Sistemas
-> **Autor:** [Nombre Apellido]
+> **Autor:** Brayhan Mas y rubi
 
 ---
 
