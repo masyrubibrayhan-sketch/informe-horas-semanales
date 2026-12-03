@@ -2,7 +2,7 @@
 
 Programa en Python que calcula el total de horas semanales de cada recurso de un equipo y clasifica su jornada laboral como **Sobretiempo** u **Horario estándar**.
 
-> **Curso:** Fundamentos de Programación (213022) · **Fase 5:** Evaluación Final POA
+> **Curso:** Fundamentos de Programación (213022_54) · **Fase 5:** Evaluación Final POA
 > **Universidad Nacional Abierta y a Distancia (UNAD)** · Programa de Ingeniería de Sistemas
 > **Autor:** Brayhan Mas y rubi
 
@@ -71,9 +71,9 @@ programa-python/
 
 ## Autor
 
-**[Nombre Apellido]**
+**[Brayhan Mas y rubi]**
 Estudiante de Ingeniería de Sistemas, UNAD
-Grupo [número de grupo] · Centro [nombre del centro]
+Grupo [213022_54]
 
 ---
 
